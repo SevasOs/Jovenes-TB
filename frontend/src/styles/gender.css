@@ -1,0 +1,20 @@
+/* Elegir Hombre / Mujer y ventana "Completa tu perfil". Colores: theme/pages/registro-genero.css */
+.gender-choice { border: 0; padding: 0; margin: 0 0 1rem; background: none; }
+.gender-choice legend { font-weight: 700; margin-bottom: .5rem; padding: 0; background: none; }
+.gender-options { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.gender-option { position: relative; display: grid; place-items: center; padding: .85rem .5rem; border-radius: var(--radius-field);
+  border: 2px solid var(--genero-borde); background: var(--genero-fondo); color: var(--genero-texto); font-weight: 700; cursor: pointer;
+  transition: border-color .2s, background-color .2s, transform .15s; }
+.gender-option:hover { transform: translateY(-2px); }
+.gender-option input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.gender-option:has(input:focus-visible) { outline: 3px solid var(--contorno-teclado, currentColor); outline-offset: 2px; }
+.gender-option.hombre.on { border-color: var(--genero-hombre); background: var(--genero-hombre-fondo); }
+.gender-option.mujer.on { border-color: var(--genero-mujer); background: var(--genero-mujer-fondo); }
+
+.completar { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 1rem; background: var(--completar-cortina); overflow-y: auto; }
+.completar-card { width: min(26rem, 100%); background: var(--completar-fondo); color: var(--completar-texto); border-radius: var(--radius-card);
+  padding: 1.5rem; animation: completar-in .3s ease; }
+.completar-card h2 { margin-top: 0; }
+.completar-card > button { width: 100%; background: var(--completar-boton-fondo); color: var(--completar-boton-texto); }
+@keyframes completar-in { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .completar-card, .gender-option { animation: none; transition: none; } }

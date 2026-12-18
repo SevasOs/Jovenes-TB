@@ -1,0 +1,17 @@
+/* COLORES DE: RETOS del comité: selector de tipo de reto.
+   Lo que cambies aquí solo afecta a esa pantalla. */
+.pg-comite-retos {
+  /* Selector de tipo de reto */
+  --tipo-fondo: #ffffff;
+  --tipo-borde: #dfdfdf;
+  --tipo-texto: #000000;
+  --tipo-suave: #4a4a4a;
+  --tipo-hover-borde: #718aa0;
+  --tipo-icono-fondo: #f1f3f4;
+  --tipo-icono-color: #c72d35;
+  --tipo-elegido-fondo: #c72d35;
+  --tipo-elegido-borde: #c72d35;
+  --tipo-elegido-texto: #ffffff;
+  --tipo-elegido-icono-fondo: #ffffff;
+  --tipo-elegido-icono-color: #c72d35;
+}

@@ -1,0 +1,7 @@
+/* COLORES DE: aviso "Hoy cumple…" que sale arriba en las pantallas del comité. */
+.shell {
+  --aviso-cumple-fondo: #fdeccc;
+  --aviso-cumple-texto: #5e3b00;
+  --aviso-cumple-boton-fondo: #5e3b00;
+  --aviso-cumple-boton-texto: #ffffff;
+}

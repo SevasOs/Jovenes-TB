@@ -1,0 +1,18 @@
+/* Barra superior, menú y página (celular). */
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .7rem 1rem; background: var(--superior-fondo); }
+.topbar .brand { display: flex; align-items: center; gap: .5rem; min-width: 0; color: var(--superior-nombre);
+  font: 800 1.05rem/1.2 var(--font-titles); }
+.topbar .logo { height: 2rem; flex: none; }
+.topbar .row { flex-wrap: nowrap; }
+.topbar button.link { color: var(--superior-salir); }
+.tag { font: 700 .75rem var(--font-text); background: var(--comite-fondo); color: var(--comite-texto); border-radius: 99px; padding: .15rem .6rem; }
+.avatar { width: 2.5rem; height: 2.5rem; flex: none; display: grid; place-items: center; border-radius: 50%;
+  font-weight: 700; font-size: .85rem; text-decoration: none; }
+.topbar .avatar { background: var(--cuenta-fondo); color: var(--cuenta-texto); }
+.menu { position: fixed; inset: auto 0 0 0; display: flex; background: var(--menu-fondo); z-index: 10;
+  border-top: 1px solid var(--menu-borde); padding: .35rem .25rem calc(.35rem + env(safe-area-inset-bottom)); }
+.menu a { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: .4rem 0; border-radius: 12px; font-size: .7rem; font-weight: 600; text-decoration: none; color: var(--menu-texto); }
+.menu a.active { background: var(--menu-activo-fondo); color: var(--menu-activo-texto); }
+.menu-toggle { display: none; }
+.page { max-width: 680px; margin: 0 auto; padding: .5rem 1rem 7rem; }

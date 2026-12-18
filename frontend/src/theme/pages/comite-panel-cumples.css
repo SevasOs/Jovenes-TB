@@ -1,0 +1,18 @@
+/* COLORES DE: bloque "Cumpleaños" del Panel del comité.
+   Lo que cambies aquí solo afecta a esa pantalla. */
+.pg-comite-panel {
+  --cumples-fondo: #ffffff;
+  --cumples-titulo: #000000;
+  --cumples-texto: #000000;
+  --cumples-suave: #4a4a4a;
+  --cumples-linea: #e3e5e8;
+  --cumples-enlace: #c72d35;
+  --cumples-avatar-fondo: #dfdfdf;
+  --cumples-avatar-texto: #000000;
+  --cumples-tarjeta-fondo: #f1f3f4;        /* cada persona */
+  --cumples-hoy-fondo: #c72d35;            /* quien cumple hoy */
+  --cumples-hoy-texto: #ffffff;
+  --cumples-hombre: #2f6db0;               /* aro de la foto */
+  --cumples-mujer: #d4708a;
+  --cumples-sin: #9aa0a8;
+}

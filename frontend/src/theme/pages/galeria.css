@@ -1,0 +1,60 @@
+/* COLORES DE: Galería.
+   Lo que cambies aquí solo afecta a esta pantalla. */
+.pg-galeria {
+  /* Página */
+  --fondo: #f1f3f4;
+  --titulo: #000000;
+  --texto: #000000;
+  --texto-suave: #4a4a4a;
+  --enlace: #c72d35;
+
+  /* Tarjetas */
+  --tarjeta-fondo: #ffffff;
+  --tarjeta-titulo: #000000;
+  --tarjeta-texto: #000000;
+  --tarjeta-texto-suave: #4a4a4a;
+  --tarjeta-enlace: #c72d35;
+  --linea: #d9dbe0;
+  --nota-fondo: #f1f3f4;
+  --nota-texto: #000000;
+
+  /* Botones */
+  --boton-fondo: #c72d35;
+  --boton-texto: #ffffff;
+  --boton2-fondo: #dfdfdf;
+  --boton2-texto: #000000;
+  --boton-borrar: #a3141c;
+
+  /* Campos para escribir */
+  --campo-fondo: #ffffff;
+  --campo-texto: #000000;
+  --campo-borde: #d9dbe0;
+  --campo-foco: #c72d35;
+  --casilla: #c72d35;
+  --contorno-teclado: #000000;
+
+  /* Avisos */
+  --exito-fondo: #dcf3e8;
+  --exito-texto: #0b5e3e;
+  --error-fondo: #fde5e2;
+  --error-texto: #9d2417;
+}
+
+/* Fotos y visor de la galería */
+.pg-galeria {
+  --galeria-miniatura-fondo: #dfdfdf;       /* mientras carga la foto */
+  --galeria-texto-foto: #ffffff;            /* texto sobre la miniatura */
+  --galeria-degradado: rgb(0 0 0 / .7);
+  --galeria-borrar-fondo: #c72d35;          /* botón × del comité */
+  --galeria-borrar-texto: #ffffff;
+  --galeria-visor-fondo: rgb(0 0 0 / .92);  /* foto en grande */
+  --galeria-visor-texto: #ffffff;
+  --galeria-visor-boton-fondo: #ffffff;
+  --galeria-visor-boton-texto: #000000;
+  --galeria-alto-fila: 9rem;                /* alto aproximado de cada fila en celular */
+  --galeria-separacion: .35rem;             /* espacio entre fotos */
+  --galeria-margen: .5rem;                  /* espacio junto al menú y al borde */
+  --galeria-esquinas: 10px;
+  --galeria-velocidad: .25s;                /* 0s = sin animación */
+}
+@media (min-width: 900px) { .pg-galeria { --galeria-alto-fila: 20rem; --galeria-margen: 1rem; } }

@@ -1,0 +1,38 @@
+/* Pantalla "Rankings" del comité. Colores: theme/pages/comite-rankings.css */
+.pg-comite-rankings .page { max-width: var(--pagina-ancho, 1200px); }
+.rk-layout { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); margin-top: 1rem; }
+@media (min-width: 900px) { .rk-layout { grid-template-columns: 19rem minmax(0, 1fr); align-items: start; } }
+
+.rk-cycles { display: flex; gap: .6rem; margin: 0; padding: 0 0 .4rem; list-style: none; overflow-x: auto; }
+@media (min-width: 900px) { .rk-cycles { flex-direction: column; overflow: visible; padding: 0; position: sticky; top: 1rem; } }
+.rk-cycles li { flex: none; width: min(16rem, 78vw); }
+@media (min-width: 900px) { .rk-cycles li { width: auto; } }
+.rk-cycle { display: flex; flex-direction: column; align-items: stretch; gap: .35rem; width: 100%; padding: .85rem 1rem; border: 2px solid var(--rk-ciclo-borde);
+  border-radius: var(--radius-card); background: var(--rk-ciclo-fondo); color: var(--rk-ciclo-texto); font: inherit; text-align: left; cursor: pointer;
+  transition: transform .15s, border-color .2s, background-color .2s; }
+.rk-cycle:hover { transform: translateY(-2px); filter: none; }
+.rk-cycle.on { border-color: var(--rk-ciclo-elegido-borde); background: var(--rk-ciclo-elegido-fondo); }
+.rk-cycle-head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.rk-dates { color: var(--rk-ciclo-suave); }
+.rk-badge { padding: .1rem .6rem; border-radius: 99px; font-size: .75rem; font-weight: 700; background: var(--rk-etiqueta-cerrado-fondo); color: var(--rk-etiqueta-cerrado-texto); white-space: nowrap; }
+.rk-badge.live { background: var(--rk-etiqueta-vivo-fondo); color: var(--rk-etiqueta-vivo-texto); }
+.rk-champ { display: flex; align-items: center; gap: .5rem; margin-top: .2rem; }
+.rk-champ > svg { width: 1.2rem; height: 1.2rem; flex: none; color: var(--rk-campeon-icono); }
+.rk-champ .avatar { width: 2rem; height: 2rem; font-size: .7rem; }
+.rk-champ b, .rk-champ small { display: block; }
+.rk-champ small { color: var(--rk-ciclo-suave); }
+
+.rk-head { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: .5rem 1rem; }
+.rk-head h2 { margin: 0; }
+.rk-head p { margin: .15rem 0 0; }
+.rk-figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; margin: 1rem 0; }
+.rk-figures div { padding: .7rem .9rem; border-radius: var(--radius-field); background: var(--rk-cifra-fondo); }
+.rk-figures span { display: block; font-size: .8rem; color: var(--rk-cifra-etiqueta); }
+.rk-figures strong { font: 800 1.6rem/1.2 var(--font-titles); color: var(--rk-cifra-valor); }
+.rk-search { position: relative; display: flex; align-items: center; margin-bottom: .5rem; }
+.rk-search > svg { position: absolute; left: .85rem; width: 1.2rem; height: 1.2rem; color: var(--rk-busca-icono); pointer-events: none; }
+.rk-search input { width: 100%; padding-left: 2.6rem; background: var(--rk-busca-fondo); color: var(--rk-busca-texto); border-color: var(--rk-busca-borde); }
+.rk-search input:focus { border-color: var(--rk-busca-foco); }
+.rk-note { font-size: .85rem; }
+@media (prefers-reduced-motion: reduce) { .rk-cycle { transition: none; } }
+.rk-champ .avatar, .rk-page .list .avatar { background: var(--iniciales-fondo); color: var(--iniciales-texto); }

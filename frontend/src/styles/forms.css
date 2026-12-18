@@ -1,0 +1,21 @@
+/* Botones, campos y casillas. */
+button, .button { display: inline-block; font: 700 1rem var(--font-text); border: 0; border-radius: var(--radius-pill);
+  padding: .75rem 1.4rem; background: var(--boton-fondo); color: var(--boton-texto); cursor: pointer; text-decoration: none; text-align: center; }
+button:hover:not(:disabled) { filter: brightness(1.08); }
+button:disabled { opacity: .5; cursor: not-allowed; }
+button.wide { width: 100%; }
+button.secondary { background: var(--boton2-fondo); color: var(--boton2-texto); }
+button.link { background: none; padding: .3rem; border-radius: 4px; color: var(--enlace); text-decoration: underline; }
+button.link.danger { color: var(--boton-borrar); }
+:focus-visible { outline: 3px solid var(--contorno-teclado, currentColor); outline-offset: 2px; }
+.field { display: block; margin-bottom: .9rem; }
+.field > span { display: block; font-weight: 600; font-size: .92rem; margin-bottom: .3rem; }
+input:not([type="checkbox"]), textarea, select { width: 100%; min-height: 3rem; font: 16px var(--font-text);
+  padding: .7rem .9rem; border: 2px solid var(--campo-borde); border-radius: var(--radius-field); background: var(--campo-fondo); color: var(--campo-texto); }
+input:focus, textarea:focus, select:focus { border-color: var(--campo-foco); }
+fieldset { border: 0; border-radius: var(--radius-field); background: var(--acudiente-fondo); color: var(--acudiente-texto); padding: 1rem; margin: 0 0 1rem; }
+fieldset .muted { color: inherit; }
+legend { float: left; width: 100%; padding: 0; font: 700 1.05rem var(--font-titles); }
+legend + * { clear: both; }
+.check { display: flex; gap: .7rem; align-items: center; padding: .5rem 0; }
+.check input { width: 1.3rem; height: 1.3rem; flex: none; accent-color: var(--casilla); }

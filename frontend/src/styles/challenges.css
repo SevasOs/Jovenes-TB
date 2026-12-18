@@ -1,0 +1,15 @@
+/* Tarjetas de retos. */
+.card > .row.between:first-child { margin-bottom: .85rem; }
+.card > .row.between:first-child + h3 { margin-top: .1rem; }
+.challenge > a.button, .challenge > .note { margin-top: .85rem; }
+.challenge > .note + a.button { margin-top: .5rem; }
+.challenge.semanal { --kind: var(--tipo-semanal); }
+.challenge.mensual { --kind: var(--tipo-mensual); }
+.challenge.evento { --kind: var(--tipo-evento); }
+.challenge.lectura { --kind: var(--tipo-lectura); }
+.challenge.servicio { --kind: var(--tipo-servicio); }
+.challenge.asistencia { --kind: var(--tipo-asistencia); }
+.challenge.otro { --kind: var(--tipo-otro); }
+.kind { display: flex; align-items: center; gap: .4rem; color: var(--kind); font-weight: 700; text-transform: capitalize; }
+.coin { width: 3.6rem; height: 3.6rem; display: grid; place-items: center; border-radius: 50%; color: var(--moneda-texto);
+  background: var(--moneda-fondo); box-shadow: inset 0 0 0 3px var(--moneda-borde); font: 800 1.05rem var(--font-titles); }

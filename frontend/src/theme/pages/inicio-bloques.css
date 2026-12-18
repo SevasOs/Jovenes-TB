@@ -1,0 +1,58 @@
+/* COLORES DE: bloques del Inicio del joven (Retos para ti, Anuncios, Los primeros, Tus últimos puntos).
+   Lo que cambies aquí solo afecta a esa pantalla. Los colores del marcador rojo siguen en inicio.css */
+.pg-inicio {
+  --pagina-ancho: 1200px; /* ancho máximo en computador */
+
+  /* Retos para ti */
+  --retos-fondo: #ffffff;
+  --retos-titulo: #000000;
+  --retos-texto: #000000;
+  --retos-suave: #4a4a4a;
+  --retos-linea: #e3e5e8;
+  --retos-enlace: #c72d35;
+  --retos-icono-fondo: #f1f3f4;
+  --retos-icono-color: #c72d35;
+  --retos-urgente: #c72d35;
+  --retos-boton-fondo: #c72d35;
+  --retos-boton-texto: #ffffff;
+
+  /* Anuncios */
+  --anuncios-fondo: #ffffff;
+  --anuncios-titulo: #000000;
+  --anuncios-texto: #000000;
+  --anuncios-suave: #4a4a4a;
+  --anuncios-linea: #e3e5e8;
+  --anuncios-enlace: #c72d35;
+  --anuncios-destacado-fondo: #eaeef2;
+  --anuncios-destacado-borde: #c72d35;
+  --anuncios-nuevo-fondo: #c72d35;
+  --anuncios-nuevo-texto: #ffffff;
+
+  /* Los primeros */
+  --top-fondo: #ffffff;
+  --top-titulo: #000000;
+  --top-texto: #000000;
+  --top-suave: #4a4a4a;
+  --top-linea: #e3e5e8;
+  --top-enlace: #c72d35;
+  --top-posicion: #718aa0;
+  --top-puntos: #000000;
+  --top-yo-fondo: #f8e3e4;
+  --top-yo-texto: #000000;
+  --top-avatar-fondo: #dfdfdf;
+  --top-avatar-texto: #000000;
+
+  /* Tus últimos puntos */
+  --historial-fondo: #ffffff;
+  --historial-titulo: #000000;
+  --historial-texto: #000000;
+  --historial-suave: #4a4a4a;
+  --historial-linea: #e3e5e8;
+  --historial-enlace: #c72d35;
+
+  /* Etiqueta de puntos (+50) */
+  --puntos-chip-fondo: #f8e3e4;
+  --puntos-chip-texto: #a3141c;
+  --puntos-ganados: #0b6b47;
+  --puntos-perdidos: #a3141c;
+}

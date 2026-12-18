@@ -1,0 +1,17 @@
+/* FOTO Y TARJETA DE PERFIL (esquina superior derecha) y foto del registro. */
+:root {
+  --perfil-fondo: #ffffff;            /* tarjeta */
+  --perfil-texto: #000000;
+  --perfil-cabecera-fondo: #c72d35;   /* franja superior */
+  --perfil-cabecera-texto: #ffffff;
+  --perfil-dato-fondo: #f1f3f4;       /* cuadros de puntos y posición */
+  --perfil-dato-texto: #000000;
+  --perfil-hover-fondo: #c72d35;      /* opción al pasar el mouse */
+  --perfil-hover-texto: #ffffff;
+  --perfil-boton-fondo: #dfdfdf;      /* "Cambiar foto" */
+  --perfil-boton-texto: #000000;
+  --perfil-borde: #c72d35;            /* aro alrededor de la foto */
+
+  --perfil-ancho: 18rem;
+  --perfil-velocidad: .25s;           /* 0s = sin animación */
+}

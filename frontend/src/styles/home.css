@@ -1,0 +1,140 @@
+/* Marcador del joven. */
+.scoreboard { background: var(--marcador-fondo); color: var(--marcador-texto); border-radius: var(--radius-hero); padding: 1.5rem 1.25rem; }
+.scoreboard h1 { font-size: 1.4rem; margin: 0; color: var(--marcador-titulo); }
+.score { margin: .25rem 0 1rem; }
+.score strong { display: block; font: 800 5.5rem/1 var(--font-titles); color: var(--marcador-puntos); }
+.scoreboard dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: 0 0 1.25rem; }
+.scoreboard dl div { background: var(--marcador-cuadro-fondo); color: var(--marcador-cuadro-texto); border-radius: 14px; padding: .6rem .7rem; }
+.scoreboard dt { font-size: .75rem; }
+.scoreboard dd { margin: 0; font: 800 1.2rem var(--font-titles); }
+progress { appearance: none; width: 100%; height: 14px; border: 0; border-radius: 99px; overflow: hidden; background: var(--barra-fondo); }
+progress::-webkit-progress-bar { background: var(--barra-fondo); }
+progress::-webkit-progress-value { background: var(--barra-relleno); }
+progress::-moz-progress-bar { background: var(--barra-relleno); }
+.button.sun { background: var(--marcador-boton-fondo); color: var(--marcador-boton-texto); }
+.delta { font: 800 1.15rem var(--font-titles); color: var(--puntos-ganados); }
+
+/* =====================================================================
+   INICIO (jóvenes y comité): rejilla y bloques.
+   Aquí solo hay formas y espacios. Los colores de cada bloque están en
+   theme/pages/inicio-bloques.css y comite-panel-bloques.css
+   ===================================================================== */
+.pg-inicio .page, .pg-comite-panel .page { max-width: var(--pagina-ancho, 680px); }
+.home { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-top: .5rem; }
+.home > * { min-width: 0; margin: 0; }
+
+/* Cada bloque toma sus colores de las variables de su nombre (anuncios, retos, top…). */
+.block { background: var(--b-fondo); color: var(--b-texto); border-radius: var(--radius-card); padding: 1.1rem 1.25rem; }
+.block.anuncios { --b-fondo: var(--anuncios-fondo); --b-titulo: var(--anuncios-titulo); --b-texto: var(--anuncios-texto); --b-suave: var(--anuncios-suave); --b-linea: var(--anuncios-linea); --b-enlace: var(--anuncios-enlace); }
+.block.retos { --b-fondo: var(--retos-fondo); --b-titulo: var(--retos-titulo); --b-texto: var(--retos-texto); --b-suave: var(--retos-suave); --b-linea: var(--retos-linea); --b-enlace: var(--retos-enlace); }
+.block.top { --b-fondo: var(--top-fondo); --b-titulo: var(--top-titulo); --b-texto: var(--top-texto); --b-suave: var(--top-suave); --b-linea: var(--top-linea); --b-enlace: var(--top-enlace); --b-avatar-fondo: var(--top-avatar-fondo); --b-avatar-texto: var(--top-avatar-texto); }
+.block.historial { --b-fondo: var(--historial-fondo); --b-titulo: var(--historial-titulo); --b-texto: var(--historial-texto); --b-suave: var(--historial-suave); --b-linea: var(--historial-linea); --b-enlace: var(--historial-enlace); }
+.block.pendientes { --b-fondo: var(--pendientes-fondo); --b-titulo: var(--pendientes-titulo); --b-texto: var(--pendientes-texto); --b-suave: var(--pendientes-suave); --b-linea: var(--pendientes-linea); --b-enlace: var(--pendientes-enlace); --b-avatar-fondo: var(--pendientes-avatar-fondo); --b-avatar-texto: var(--pendientes-avatar-texto); }
+.block.movimientos { --b-fondo: var(--movimientos-fondo); --b-titulo: var(--movimientos-titulo); --b-texto: var(--movimientos-texto); --b-suave: var(--movimientos-suave); --b-linea: var(--movimientos-linea); --b-enlace: var(--movimientos-enlace); }
+.block.publicaciones { --b-fondo: var(--publicaciones-fondo); --b-titulo: var(--publicaciones-titulo); --b-texto: var(--publicaciones-texto); --b-suave: var(--publicaciones-suave); --b-linea: var(--publicaciones-linea); --b-enlace: var(--publicaciones-enlace); }
+
+.block-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: .35rem; }
+.block-head h2 { margin: 0; font-size: 1.15rem; color: var(--b-titulo); }
+.block-head a { color: var(--b-enlace); font-weight: 700; font-size: .9rem; text-decoration: none; white-space: nowrap; }
+.block-head a:hover { text-decoration: underline; }
+.block small, .block .muted { color: var(--b-suave); }
+.block-empty { color: var(--b-suave); margin: .5rem 0 .25rem; }
+.block ul, .block ol { list-style: none; margin: 0; padding: 0; }
+.block li { display: flex; align-items: center; gap: .75rem; padding: .8rem 0; border-top: 1px solid var(--b-linea); }
+.block li:first-child { border-top: 0; }
+.block li small { display: block; }
+.block .avatar { background: var(--b-avatar-fondo); color: var(--b-avatar-texto); }
+.pts-badge { font: 800 .85rem var(--font-titles); padding: .15rem .6rem; border-radius: 99px; white-space: nowrap;
+  background: var(--puntos-chip-fondo); color: var(--puntos-chip-texto); }
+
+/* Retos */
+.reto-icon { width: 2.5rem; height: 2.5rem; flex: none; display: grid; place-items: center; border-radius: 12px;
+  background: var(--retos-icono-fondo); color: var(--retos-icono-color); }
+.reto-title { display: block; overflow-wrap: anywhere; }
+.block li small.reto-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .75rem; margin-top: .15rem; }
+.reto-meta .tipo { text-transform: capitalize; }
+.reto-meta .urgent { color: var(--retos-urgente); font-weight: 700; }
+.reto-go { flex: none; padding: .45rem 1rem; border-radius: var(--radius-pill); font-weight: 700; font-size: .9rem; text-decoration: none;
+  background: var(--retos-boton-fondo); color: var(--retos-boton-texto); transition: filter .15s, transform .15s; }
+.reto-go:hover { filter: brightness(.92); transform: translateY(-1px); }
+
+/* Anuncios */
+.news-featured { background: var(--anuncios-destacado-fondo); border-left: 4px solid var(--anuncios-destacado-borde);
+  border-radius: 12px; padding: .9rem 1rem; margin: .4rem 0 .25rem; }
+.news-featured h3 { margin: .2rem 0 .35rem; color: var(--anuncios-titulo); }
+.news-featured p { margin: 0; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.news-meta { display: flex; align-items: center; gap: .5rem; }
+.news-new { font: 800 .72rem var(--font-text); padding: .1rem .55rem; border-radius: 99px;
+  background: var(--anuncios-nuevo-fondo); color: var(--anuncios-nuevo-texto); }
+.news-item a { color: var(--b-enlace); font-weight: 600; text-decoration: none; }
+.news-item a:hover { text-decoration: underline; }
+
+/* Ranking corto */
+.top-row { padding: .55rem .5rem !important; border-radius: 12px; }
+.top-list li + li { border-top: 0; }
+.top-row .pos { width: 1.4rem; text-align: center; font: 800 1rem var(--font-titles); color: var(--top-posicion); }
+.top-row .name { font-weight: 600; }
+.top-row .pts { font: 800 1.05rem var(--font-titles); color: var(--top-puntos); }
+.top-row.me { background: var(--top-yo-fondo); color: var(--top-yo-texto); }
+.top-gap { justify-content: center; padding: 0 !important; color: var(--top-suave); letter-spacing: .3em; border: 0 !important; }
+
+/* Historial y movimientos */
+.delta.neg { color: var(--puntos-perdidos); }
+.hist-item .delta, .mov-item .delta { color: var(--puntos-ganados); }
+.hist-item .delta.neg, .mov-item .delta.neg { color: var(--puntos-perdidos); }
+.pend-side { text-align: right; }
+.post-item small { display: block; }
+
+/* Comité: encabezado, accesos, cifras y aviso */
+.panel-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .75rem 1.5rem; }
+.panel-head h1 { margin: 0; }
+.panel-head p { margin: .2rem 0 0; }
+.quick { display: flex; flex-wrap: wrap; gap: .5rem; }
+.quick a { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1.1rem; border-radius: var(--radius-pill);
+  font-weight: 700; text-decoration: none; background: var(--acceso-fondo); color: var(--acceso-texto);
+  transition: background-color .15s, transform .15s; }
+.quick a:hover { background: var(--acceso-hover-fondo); transform: translateY(-1px); }
+.quick a.quick-main { background: var(--acceso-principal-fondo); color: var(--acceso-principal-texto); }
+.quick a.quick-main:hover { background: var(--acceso-principal-hover); }
+.quick-count { min-width: 1.4rem; padding: 0 .4rem; border-radius: 99px; text-align: center; font-size: .8rem;
+  background: var(--acceso-contador-fondo); color: var(--acceso-contador-texto); }
+.notice { background: var(--aviso-fondo); color: var(--aviso-texto); border-radius: var(--radius-field); padding: .75rem 1rem; font-weight: 600; }
+.notice a { color: inherit; text-decoration: underline; }
+.figures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.figure { background: var(--cifra-fondo); border-radius: var(--radius-card); padding: .9rem 1.1rem; display: grid; gap: .15rem; align-content: start; }
+.figure span { color: var(--cifra-etiqueta); font-size: .9rem; }
+.figure strong { font: 800 1.8rem/1.2 var(--font-titles); color: var(--cifra); overflow-wrap: anywhere; }
+.figure:last-child strong { font-size: 1.15rem; line-height: 1.9rem; }
+.figure.alert-figure { background: var(--cifra-alerta-fondo); }
+.figure.alert-figure strong { color: var(--cifra-alerta); }
+.panel-publicar h3 { margin-top: 0; }
+
+/* ---------- Computador ---------- */
+@media (min-width: 900px) {
+  .home { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1.25rem; margin-top: 1rem; }
+
+  /* Jóvenes */
+  .home-hero { grid-column: 1 / 9; grid-row: 1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 2rem; align-items: center; padding: 2rem; }
+  .home-hero .score { margin-bottom: 0; }
+  .home-hero dl { grid-template-columns: repeat(3, 1fr); }
+  .home-top { grid-column: 9 / 13; grid-row: 1; }
+  .home-retos { grid-column: 1 / 8; grid-row: 2; }
+  .home-anuncios { grid-column: 8 / 13; grid-row: 2; }
+  .home-historial { grid-column: 1 / 13; grid-row: 3; }
+  .home-historial ul { columns: 2; column-gap: 2.5rem; }
+  .home-historial li { break-inside: avoid; }
+
+  /* Comité */
+  .panel-head, .notice, .figures { grid-column: 1 / -1; }
+  .figures { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .panel-pendientes { grid-column: 1 / 8; }
+  .panel-top { grid-column: 8 / 13; }
+  .panel-retos { grid-column: 1 / 8; }
+  .panel-mov { grid-column: 8 / 13; }
+  .panel-publicar { grid-column: 1 / 6; align-self: start; }
+  .panel-posts { grid-column: 6 / 13; align-self: start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reto-go, .quick a { transition: none; }
+  .reto-go:hover, .quick a:hover { transform: none; }
+}

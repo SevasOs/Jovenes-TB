@@ -1,0 +1,15 @@
+/* Podio y lista del ranking. */
+.podium { display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; gap: 6px; margin: 1rem 0; }
+.place { display: flex; flex-direction: column; align-items: center; min-width: 0; text-align: center; }
+.place .avatar { background: var(--iniciales-fondo); color: var(--iniciales-texto); }
+.place .name { font-weight: 700; font-size: .85rem; line-height: 1.25; margin: .35rem 0; overflow-wrap: anywhere; }
+.place .block { width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  border-radius: 14px 14px 0 0; font-weight: 600; }
+.place b { font: 800 2rem/1 var(--font-titles); }
+.p1 .block { height: 130px; background: var(--podio1-fondo); color: var(--podio1-texto); }
+.p2 .block { height: 100px; background: var(--podio2-fondo); color: var(--podio2-texto); }
+.p3 .block { height: 80px; background: var(--podio3-fondo); color: var(--podio3-texto); }
+.place.me .avatar { outline: 3px solid var(--mi-borde); outline-offset: 2px; }
+.position { width: 2rem; flex: none; text-align: center; font: 800 1.2rem var(--font-titles); color: var(--posicion); }
+.list li.me { background: var(--mi-fila-fondo); color: var(--mi-fila-texto); margin: 0 -.6rem; padding-inline: .6rem; border-radius: 12px; }
+.list li.me .muted, .list li.me .position { color: inherit; }

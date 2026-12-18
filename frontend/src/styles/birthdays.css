@@ -1,0 +1,95 @@
+/* Calendario de cumpleaños, bloque del panel, aviso y ventana de la tarjeta.
+   Colores: theme/pages/comite-calendario.css, comite-panel-cumples.css y theme/cumple-aviso.css */
+
+/* ---------- Aviso de hoy (arriba en todas las pantallas del comité) ---------- */
+.cake-alert { display: flex; align-items: center; gap: .75rem; margin-bottom: 1rem; padding: .65rem .9rem; border-radius: var(--radius-field);
+  background: var(--aviso-cumple-fondo); color: var(--aviso-cumple-texto); animation: cake-in .35s ease; }
+.cake-alert p { margin: 0; }
+.cake-alert > svg { width: 1.4rem; height: 1.4rem; flex: none; }
+.cake-alert-go { padding: .35rem .85rem; border-radius: 99px; background: var(--aviso-cumple-boton-fondo); color: var(--aviso-cumple-boton-texto);
+  font-weight: 700; text-decoration: none; white-space: nowrap; }
+.cake-alert-x { width: 1.9rem; height: 1.9rem; padding: 0; border-radius: 50%; background: transparent; color: inherit; font-size: 1.3rem; line-height: 1; }
+@keyframes cake-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+
+/* ---------- Bloque del panel ---------- */
+.block.cumples { --b-fondo: var(--cumples-fondo); --b-titulo: var(--cumples-titulo); --b-texto: var(--cumples-texto); --b-suave: var(--cumples-suave);
+  --b-linea: var(--cumples-linea); --b-enlace: var(--cumples-enlace); --b-avatar-fondo: var(--cumples-avatar-fondo); --b-avatar-texto: var(--cumples-avatar-texto); }
+.cakes-strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: .6rem; margin: 0; padding: 0; list-style: none; }
+.cakes-strip a { display: flex; flex-direction: column; align-items: center; gap: .3rem; height: 100%; padding: .8rem .5rem; border-radius: var(--radius-field);
+  background: var(--cumples-tarjeta-fondo); color: inherit; text-align: center; text-decoration: none; transition: transform .2s; }
+.cakes-strip a:hover { transform: translateY(-3px); }
+.cakes-strip .avatar { width: 3.2rem; height: 3.2rem; }
+.cakes-strip small { color: var(--b-suave); }
+.cakes-strip .now a { background: var(--cumples-hoy-fondo); color: var(--cumples-hoy-texto); }
+.cakes-strip .now small { color: inherit; }
+.cakes-strip .avatar.g-hombre { box-shadow: 0 0 0 3px var(--cumples-hombre); }
+.cakes-strip .avatar.g-mujer { box-shadow: 0 0 0 3px var(--cumples-mujer); }
+.cakes-strip .avatar.g-sin { box-shadow: 0 0 0 3px var(--cumples-sin); }
+@media (min-width: 900px) { .panel-cumples { grid-column: 1 / -1; } }
+
+/* ---------- Página del calendario ---------- */
+.pg-comite-calendario .page { max-width: var(--pagina-ancho, 1200px); }
+.cake-head h1 { margin-bottom: .1rem; }
+.cake-today { background: var(--cal-hoy-banner-fondo); color: var(--cal-hoy-banner-texto); border-radius: var(--radius-card); padding: .9rem 1.1rem; margin-bottom: 1rem; }
+.cake-today h2 { display: flex; align-items: center; gap: .5rem; margin: 0 0 .4rem; color: inherit; font-size: 1.15rem; }
+.cake-today h2 svg { width: 1.3rem; height: 1.3rem; }
+.cake-today ul { margin: 0; padding: 0; list-style: none; }
+.cake-today .muted { color: inherit; opacity: .85; }
+.cake-layout { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 980px) { .cake-layout { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); align-items: start; } }
+
+.cake-nav { display: flex; align-items: center; gap: .5rem; margin-bottom: .75rem; }
+.cake-nav h2 { flex: 1; margin: 0; text-align: center; font-size: 1.25rem; }
+.cake-nav button { min-width: 2.6rem; }
+.cake-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .3rem; }
+.cake-dow { padding: .3rem 0; text-align: center; font-size: .8rem; font-weight: 700; color: var(--cal-dia-semana); }
+.cake-cell { position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: .2rem;
+  min-height: 4.4rem; padding: .35rem; border: 2px solid var(--cal-celda-borde); border-radius: 12px; background: var(--cal-celda-fondo);
+  color: var(--cal-celda-texto); font: inherit; text-align: left; cursor: pointer; transition: transform .15s, border-color .2s; }
+.cake-cell.blank { border: 0; background: none; cursor: default; }
+.cake-cell:not(.blank):hover { transform: translateY(-2px); filter: none; }
+.cake-cell.has { background: var(--cal-con-cumple-fondo); }
+.cake-cell.sel { border-color: var(--cal-seleccion); }
+.cake-num { display: grid; place-items: center; min-width: 1.6rem; height: 1.6rem; border-radius: 99px; font-weight: 700; font-size: .9rem; }
+.cake-cell.today .cake-num { background: var(--cal-hoy-fondo); color: var(--cal-hoy-texto); }
+.cake-faces { display: flex; align-items: center; }
+.cake-faces .avatar { width: 1.7rem; height: 1.7rem; margin-right: -.35rem; font-size: .6rem; }
+.cake-more { margin-left: .5rem; font-size: .75rem; font-weight: 700; }
+.cake-page .avatar.g-hombre { box-shadow: 0 0 0 2px var(--cal-hombre); }
+.cake-page .avatar.g-mujer { box-shadow: 0 0 0 2px var(--cal-mujer); }
+.cake-page .avatar.g-sin { box-shadow: 0 0 0 2px var(--cal-sin); }
+.cake-legend { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; margin: .8rem 0 0; font-size: .85rem; }
+.dot { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; }
+.dot.g-hombre { background: var(--cal-hombre); } .dot.g-mujer { background: var(--cal-mujer); } .dot.g-sin { background: var(--cal-sin); }
+
+.cake-side-lists { display: grid; gap: 1rem; }
+.cake-side-lists h3 { margin-top: 0; }
+.cake-list { margin: 0; padding: 0; list-style: none; }
+.cake-row { display: flex; align-items: center; gap: .65rem; padding: .5rem 0; flex-wrap: wrap; }
+.cake-list .cake-row + .cake-row { border-top: 1px solid var(--linea); }
+.cake-row small { display: block; }
+.cake-today .cake-row small { color: inherit; }
+.cake-today .cake-row button { background: var(--cal-hoy-banner-texto); color: var(--cal-hoy-banner-fondo); }
+.cake-row select { max-width: 11rem; }
+.cake-day { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--cal-con-cumple-fondo); font-weight: 700; }
+
+@media (max-width: 560px) {
+  .cake-cell { min-height: 3.4rem; padding: .25rem; }
+  .cake-faces .avatar { width: 1.25rem; height: 1.25rem; margin-right: -.3rem; font-size: 0; }
+  .cake-num { min-width: 1.4rem; height: 1.4rem; font-size: .8rem; }
+  .cake-alert { flex-wrap: wrap; }
+}
+
+/* ---------- Ventana de la tarjeta ---------- */
+.cake-overlay { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; padding: 1rem; background: var(--ventana-sombra); overflow-y: auto; }
+.cake-dialog { display: grid; gap: 1.25rem; width: min(60rem, 100%); max-height: calc(100dvh - 2rem); overflow-y: auto; padding: 1.25rem;
+  border-radius: var(--radius-card); background: var(--ventana-fondo); color: var(--ventana-texto); animation: cake-in .3s ease; }
+@media (min-width: 820px) { .cake-dialog { grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); } }
+.cake-preview { display: grid; place-items: center; min-height: 14rem; border-radius: var(--radius-field); background: var(--ventana-vista); overflow: hidden; }
+.cake-preview img { display: block; width: 100%; height: auto; }
+.cake-side h2 { margin-top: 0; }
+.cake-side textarea { width: 100%; }
+@media (prefers-reduced-motion: reduce) { .cake-alert, .cake-dialog, .cake-cell, .cakes-strip a { animation: none; transition: none; } }
+
+/* Menú inferior del celular con 8 opciones: letras un poco más pequeñas para que no se corten. */
+@media (max-width: 560px) { .menu:has(> a:nth-of-type(8)) a .label { font-size: .64rem; letter-spacing: -.01em; } }

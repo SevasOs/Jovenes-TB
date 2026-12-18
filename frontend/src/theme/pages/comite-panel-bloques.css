@@ -1,0 +1,82 @@
+/* COLORES DE: bloques del Panel del comité (cifras, accesos, Esperan tu revisión, Retos abiertos, Los primeros,
+   Últimos puntos y Publicado en el muro). Lo que cambies aquí solo afecta a esa pantalla. */
+.pg-comite-panel {
+  --pagina-ancho: 1200px; /* ancho máximo en computador */
+
+  /* Accesos rápidos */
+  --acceso-fondo: #ffffff;
+  --acceso-texto: #000000;
+  --acceso-hover-fondo: #dfdfdf;
+  --acceso-principal-fondo: #c72d35;
+  --acceso-principal-texto: #ffffff;
+  --acceso-principal-hover: #a3141c;
+  --acceso-contador-fondo: #ffffff;
+  --acceso-contador-texto: #c72d35;
+
+  /* Cifras */
+  --cifra-fondo: #ffffff;
+  --cifra-etiqueta: #4a4a4a;
+  --cifra-alerta-fondo: #f8e3e4;
+  --cifra-alerta: #a3141c;
+
+  /* Aviso de menores sin autorización */
+  --aviso-fondo: #fdeccc;
+  --aviso-texto: #5e3b00;
+
+  /* Esperan tu revisión */
+  --pendientes-fondo: #ffffff;
+  --pendientes-titulo: #000000;
+  --pendientes-texto: #000000;
+  --pendientes-suave: #4a4a4a;
+  --pendientes-linea: #e3e5e8;
+  --pendientes-enlace: #c72d35;
+  --pendientes-avatar-fondo: #dfdfdf;
+  --pendientes-avatar-texto: #000000;
+
+  /* Retos abiertos */
+  --retos-fondo: #ffffff;
+  --retos-titulo: #000000;
+  --retos-texto: #000000;
+  --retos-suave: #4a4a4a;
+  --retos-linea: #e3e5e8;
+  --retos-enlace: #c72d35;
+  --retos-icono-fondo: #f1f3f4;
+  --retos-icono-color: #c72d35;
+  --retos-urgente: #c72d35;
+
+  /* Los primeros */
+  --top-fondo: #ffffff;
+  --top-titulo: #000000;
+  --top-texto: #000000;
+  --top-suave: #4a4a4a;
+  --top-linea: #e3e5e8;
+  --top-enlace: #c72d35;
+  --top-posicion: #718aa0;
+  --top-puntos: #000000;
+  --top-yo-fondo: #f8e3e4;
+  --top-yo-texto: #000000;
+  --top-avatar-fondo: #dfdfdf;
+  --top-avatar-texto: #000000;
+
+  /* Últimos puntos */
+  --movimientos-fondo: #ffffff;
+  --movimientos-titulo: #000000;
+  --movimientos-texto: #000000;
+  --movimientos-suave: #4a4a4a;
+  --movimientos-linea: #e3e5e8;
+  --movimientos-enlace: #c72d35;
+
+  /* Publicado en el muro */
+  --publicaciones-fondo: #ffffff;
+  --publicaciones-titulo: #000000;
+  --publicaciones-texto: #000000;
+  --publicaciones-suave: #4a4a4a;
+  --publicaciones-linea: #e3e5e8;
+  --publicaciones-enlace: #c72d35;
+
+  /* Etiqueta de puntos (+50) */
+  --puntos-chip-fondo: #f8e3e4;
+  --puntos-chip-texto: #a3141c;
+  --puntos-ganados: #0b6b47;
+  --puntos-perdidos: #a3141c;
+}

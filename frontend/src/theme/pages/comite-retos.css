@@ -1,0 +1,47 @@
+/* COLORES DE: Comité: retos.
+   Lo que cambies aquí solo afecta a esta pantalla. */
+.pg-comite-retos {
+  /* Página */
+  --fondo: #f1f3f4;
+  --titulo: #000000;
+  --texto: #000000;
+  --texto-suave: #4a4a4a;
+  --enlace: #c72d35;
+
+  /* Tarjetas */
+  --tarjeta-fondo: #ffffff;
+  --tarjeta-titulo: #000000;
+  --tarjeta-texto: #000000;
+  --tarjeta-texto-suave: #4a4a4a;
+  --tarjeta-enlace: #c72d35;
+  --linea: #d9dbe0;
+  --nota-fondo: #f1f3f4;
+  --nota-texto: #000000;
+
+  /* Botones */
+  --boton-fondo: #c72d35;
+  --boton-texto: #ffffff;
+  --boton2-fondo: #dfdfdf;
+  --boton2-texto: #000000;
+  --boton-borrar: #a3141c;
+
+  /* Campos para escribir */
+  --campo-fondo: #ffffff;
+  --campo-texto: #000000;
+  --campo-borde: #d9dbe0;
+  --campo-foco: #c72d35;
+  --casilla: #c72d35;
+  --contorno-teclado: #000000;
+
+  /* Avisos */
+  --exito-fondo: #dcf3e8;
+  --exito-texto: #0b5e3e;
+  --error-fondo: #fde5e2;
+  --error-texto: #9d2417;
+
+  /* Etiquetas de estado */
+  --estado-completado-fondo: #dcf3e8;
+  --estado-completado-texto: #0b5e3e;
+  --estado-vencido-fondo: #d9dbe0;
+  --estado-vencido-texto: #4a4a4a;
+}

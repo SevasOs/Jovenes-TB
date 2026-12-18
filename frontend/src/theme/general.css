@@ -1,0 +1,11 @@
+/* LETRAS Y FORMAS de toda la aplicación (aquí no hay colores).
+   Los colores están en la carpeta pages/, un archivo por pantalla. */
+:root {
+  color-scheme: light;
+  --font-titles: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --font-text: 'Figtree Variable', system-ui, sans-serif;
+  --radius-pill: 999px;   /* botones y etiquetas */
+  --radius-field: 12px;   /* campos y avisos */
+  --radius-card: 18px;    /* tarjetas */
+  --radius-hero: 24px;    /* marcador y formulario de entrada */
+}

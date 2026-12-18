@@ -1,0 +1,17 @@
+/* COLORES DE: elegir Hombre / Mujer (en el registro) y de la ventana "Completa tu perfil". */
+.pg-registro, .completar {
+  --genero-borde: #d9dbe0;
+  --genero-fondo: #ffffff;
+  --genero-texto: #000000;
+  --genero-hombre: #2f6db0;          /* opción elegida: hombre */
+  --genero-hombre-fondo: #e6f0fa;
+  --genero-mujer: #d4708a;           /* opción elegida: mujer */
+  --genero-mujer-fondo: #fbe8ee;
+}
+.completar {
+  --completar-fondo: #ffffff;
+  --completar-texto: #000000;
+  --completar-cortina: rgba(0, 0, 0, .55);
+  --completar-boton-fondo: #c72d35;
+  --completar-boton-texto: #ffffff;
+}

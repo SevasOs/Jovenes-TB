@@ -1,0 +1,10 @@
+/* EFECTOS DEL MENÚ: hover, flecha y velocidad de la animación. */
+:root {
+  --menu-velocidad: .3s;                        /* 0s = sin animación */
+  --menu-hover-fondo: rgb(255 255 255 / .18);   /* al pasar el mouse por una opción */
+  --menu-hover-desplazamiento: 5px;             /* cuánto se corre la opción */
+  --flecha-fondo: #ffffff;
+  --flecha-color: #c72d35;
+  --flecha-hover-fondo: #000000;
+  --flecha-hover-color: #ffffff;
+}

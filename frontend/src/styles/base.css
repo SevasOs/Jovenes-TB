@@ -1,0 +1,16 @@
+/* Fondo, textos, títulos y utilidades. */
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.55 var(--font-text); background: var(--fondo); color: var(--texto); }
+.shell, .auth { background: var(--fondo); color: var(--texto); min-height: 100dvh; }
+h1, h2, h3 { font-family: var(--font-titles); color: var(--titulo); line-height: 1.15; margin: 0 0 .6rem; letter-spacing: -.01em; }
+h1 { font-size: 2rem; font-weight: 800; }
+h2 { font-size: 1.3rem; margin-top: 1.5rem; }
+h3 { font-size: 1.2rem; }
+a { color: var(--enlace); }
+small { display: block; }
+.muted { color: var(--texto-suave); }
+.row { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+.between { justify-content: space-between; }
+.grow { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.center { text-align: center; padding: 3rem; }

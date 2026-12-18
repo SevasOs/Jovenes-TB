@@ -1,0 +1,30 @@
+/* MENÚ Y BARRA SUPERIOR (se ven en todas las pantallas con sesión). */
+:root {
+  /* Menú lateral (computador) y barra inferior (celular) */
+  --menu-fondo: #c72d35;
+  --menu-nombre: #ffffff;
+  --menu-texto: #ffffff;
+  --menu-activo-fondo: #ffffff;
+  --menu-activo-texto: #c72d35;
+  --menu-borde: #c72d35;
+
+  /* Barra superior en celular (muestra logo y nombre) */
+  --superior-fondo: #c72d35;
+  --superior-nombre: #ffffff;
+  --superior-salir: #ffffff;
+
+  /* Barra superior en computador */
+  --superior-pc-fondo: #f1f3f4;
+  --superior-pc-salir: #c72d35;
+
+  /* Avatar y etiqueta "Comité" */
+  --cuenta-fondo: #000000;
+  --cuenta-texto: #ffffff;
+  --comite-fondo: #dfdfdf;
+  --comite-texto: #000000;
+
+  /* Menú contraído */
+  --menu-ancho-contraido: 5rem;
+  /* none = contraído se ve solo el logo; flex = se ven también los iconos */
+  --menu-iconos-contraido: none;
+}

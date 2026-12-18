@@ -1,0 +1,83 @@
+/* COLORES DE: Comité: Rankings (visualizar los ciclos guardados).
+   Lo que cambies aquí solo afecta a esta pantalla. */
+.pg-comite-rankings {
+  /* Página */
+  --fondo: #f1f3f4;
+  --titulo: #000000;
+  --texto: #000000;
+  --texto-suave: #4a4a4a;
+  --enlace: #c72d35;
+
+  /* Tarjetas */
+  --tarjeta-fondo: #ffffff;
+  --tarjeta-titulo: #000000;
+  --tarjeta-texto: #000000;
+  --tarjeta-texto-suave: #4a4a4a;
+  --tarjeta-enlace: #c72d35;
+  --linea: #d9dbe0;
+  --nota-fondo: #f1f3f4;
+  --nota-texto: #000000;
+
+  /* Botones */
+  --boton-fondo: #c72d35;
+  --boton-texto: #ffffff;
+  --boton2-fondo: #dfdfdf;
+  --boton2-texto: #000000;
+  --boton-borrar: #a3141c;
+
+  /* Campos para escribir */
+  --campo-fondo: #ffffff;
+  --campo-texto: #000000;
+  --campo-borde: #d9dbe0;
+  --campo-foco: #c72d35;
+  --casilla: #c72d35;
+  --contorno-teclado: #000000;
+
+  /* Avisos */
+  --exito-fondo: #dcf3e8;
+  --exito-texto: #0b5e3e;
+  --error-fondo: #fde5e2;
+  --error-texto: #9d2417;
+
+  /* Podio */
+  --podio1-fondo: #c72d35;
+  --podio1-texto: #ffffff;
+  --podio2-fondo: #718aa0;
+  --podio2-texto: #ffffff;
+  --podio3-fondo: #dfdfdf;
+  --podio3-texto: #000000;
+  --iniciales-fondo: #000000;
+  --iniciales-texto: #ffffff;
+  --mi-borde: #c72d35;
+
+  /* Lista */
+  --posicion: #c72d35;
+  --mi-fila-fondo: #dfdfdf;
+  --mi-fila-texto: #000000;
+
+  /* Pantalla */
+  --pagina-ancho: 1200px;
+
+  /* Lista de ciclos */
+  --rk-ciclo-fondo: #ffffff;
+  --rk-ciclo-texto: #000000;
+  --rk-ciclo-suave: #4a4a4a;
+  --rk-ciclo-borde: #e3e5e8;
+  --rk-ciclo-elegido-borde: #c72d35;
+  --rk-ciclo-elegido-fondo: #fdf1f0;
+  --rk-etiqueta-cerrado-fondo: #dfdfdf;     /* "Cerrado" */
+  --rk-etiqueta-cerrado-texto: #000000;
+  --rk-etiqueta-vivo-fondo: #dcf3e8;        /* "En curso" */
+  --rk-etiqueta-vivo-texto: #0b5e3e;
+  --rk-campeon-icono: #c72d35;
+
+  /* Cifras y buscador */
+  --rk-cifra-fondo: #ffffff;
+  --rk-cifra-etiqueta: #4a4a4a;
+  --rk-cifra-valor: #000000;
+  --rk-busca-fondo: #ffffff;
+  --rk-busca-texto: #000000;
+  --rk-busca-borde: #d9dbe0;
+  --rk-busca-foco: #c72d35;
+  --rk-busca-icono: #4a4a4a;
+}

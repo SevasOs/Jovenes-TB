@@ -1,0 +1,73 @@
+/* Computador (900px o más). Debe cargarse al final. */
+.menu-arrow { display: none; }
+
+@media (min-width: 900px) {
+  .auth { flex-direction: row; }
+  .cover { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+  .slogan { font-size: 4.5rem; }
+  .sheet { flex: 1; border-radius: 32px 0 0 32px; display: flex; flex-direction: column; justify-content: center; }
+  .sheet form { width: 100%; }
+
+  /* La primera columna mide lo que mide el menú. */
+  .shell { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  .topbar { grid-column: 2; justify-content: flex-end; background: var(--superior-pc-fondo); }
+  .topbar button.link { color: var(--superior-pc-salir); }
+  .topbar .brand { display: none; }
+
+  /* ---------- Menú lateral ---------- */
+  .menu { position: sticky; top: 0; height: 100dvh; grid-column: 1; grid-row: 1 / span 2; flex-direction: column;
+    justify-content: flex-start; gap: .25rem; border: 0; padding: 1rem .75rem;
+    width: var(--menu-ancho-abierto, 20rem); transition: width var(--menu-velocidad) ease; }
+  .menu-toggle { display: block; width: 100%; overflow: hidden; flex: none; padding: .4rem 0; margin-bottom: 1rem;
+    background: none; color: var(--menu-nombre); border-radius: 12px; text-align: left; }
+  .brand-row { display: flex; align-items: center; gap: .75rem; width: max-content; padding-inline: .25rem;
+    font: 800 1.15rem var(--font-titles); white-space: nowrap; }
+  .brand-row .mark { width: 3rem; height: 2.5rem; flex: none; display: grid; place-items: center; }
+  .brand-row .logo { max-width: 3rem; max-height: 2.5rem; object-fit: contain; }
+  .brand-row .name { transition: opacity var(--menu-velocidad); }
+
+  .menu a { flex: none; flex-direction: row; gap: .75rem; padding: .75rem 1.05rem; font-size: .95rem; overflow: hidden;
+    white-space: nowrap;
+    transition: background-color .2s, color .2s, transform .2s; }
+  .menu a svg { flex: none; transition: transform .2s; }
+  .menu a .label { transition: opacity var(--menu-velocidad); }
+  .menu a:hover:not(.active) { background: var(--menu-hover-fondo); transform: translateX(var(--menu-hover-desplazamiento)); }
+  .menu a:hover svg { transform: scale(1.2); }
+  .menu .tag { align-self: flex-start; margin: -.5rem 0 .75rem .6rem; transition: opacity var(--menu-velocidad); }
+
+  /* ---------- Flecha, siempre visible en el borde ---------- */
+  .menu-arrow { display: grid; place-items: center; position: absolute; top: 1.6rem; right: -1.25rem;
+    width: 2rem; height: 2rem; padding: 0; border-radius: 50%; background: var(--flecha-fondo); color: var(--flecha-color);
+    box-shadow: 0 2px 8px rgb(0 0 0 / .25); transition: background-color .2s, color .2s, transform .2s; }
+  .menu-arrow:hover:not(:disabled) { background: var(--flecha-hover-fondo); color: var(--flecha-hover-color); transform: scale(1.15); filter: none; }
+  .menu-arrow svg { transition: transform var(--menu-velocidad) ease; }
+
+  /* ---------- Menú contraído ---------- */
+  .menu-cerrado .menu { width: var(--menu-ancho-contraido); }
+  .menu-cerrado .menu-arrow svg { transform: rotate(180deg); }
+  .menu-cerrado .brand-row .name, .menu-cerrado .menu a .label, .menu-cerrado .menu .tag { opacity: 0; }
+  .menu-cerrado .menu a:hover { transform: none; }
+
+  .page { grid-column: 2; width: 100%; padding-bottom: 3rem; }
+
+  .pg-inicio .page, .pg-comite-panel .page { padding: 1rem 2rem 3rem; }
+  .scoreboard { display: grid; grid-template-columns: minmax(240px, 1fr) minmax(300px, 1.35fr);
+    gap: 1.5rem 2rem; align-items: center; padding: 1.75rem 2rem; }
+  .scoreboard .score { margin-bottom: 1.1rem; }
+  .scoreboard-stats dl { margin-bottom: 1.1rem; }
+  .scoreboard-progress { margin-bottom: 0; }
+  .dash-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+
+  .panel-head { flex-direction: row; justify-content: space-between; align-items: center; }
+  .panel-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+  .panel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+  .panel-posts-scroll { max-height: 360px; overflow-y: auto; padding-right: .35rem; }
+}
+@media (max-width: 899px) {
+  .menu .tag { display: none; }
+  .menu a { transition: background-color .2s, color .2s, transform .15s; }
+  .menu a:active { transform: scale(.94); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .menu, .menu *, .menu a { transition: none !important; }
+}

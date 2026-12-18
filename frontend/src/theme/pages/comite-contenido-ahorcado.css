@@ -1,0 +1,16 @@
+/* COLORES DE: EDITOR DE JUEGOS del comité: vista previa del ahorcado.
+   Lo que cambies aquí solo afecta a esa pantalla. */
+.pg-comite-contenido {
+  /* Ahorcado */
+  --ahorcado-papel: #ffffff;                /* fondo del dibujo */
+  --ahorcado-trazo: #000000;                /* base, poste, viga y cuerda */
+  --ahorcado-figura: #c72d35;               /* el muñeco */
+  --ahorcado-guion: #000000;                /* línea bajo cada letra */
+  --ahorcado-letra: #000000;                /* letra descubierta */
+  --ahorcado-fallo-fondo: #fde5e2;          /* letras falladas */
+  --ahorcado-fallo-texto: #9d2417;
+  --ahorcado-tecla-acierto-fondo: #0b6b47;
+  --ahorcado-tecla-acierto-texto: #ffffff;
+  --ahorcado-tecla-fallo-fondo: #718aa0;
+  --ahorcado-tecla-fallo-texto: #ffffff;
+}

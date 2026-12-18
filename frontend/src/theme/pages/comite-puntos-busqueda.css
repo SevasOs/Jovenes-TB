@@ -1,0 +1,11 @@
+/* COLORES DE: Comité: puntos, buscador de jóvenes (la lupa).
+   Lo que cambies aquí solo afecta a esta pantalla. */
+.pg-comite-puntos {
+  --busqueda-fondo: #ffffff;
+  --busqueda-texto: #000000;
+  --busqueda-borde: #d9dbe0;
+  --busqueda-foco: #c72d35;
+  --busqueda-icono: #4a4a4a;          /* la lupa */
+  --busqueda-borrar-fondo: #dfdfdf;   /* botón × para limpiar */
+  --busqueda-borrar-texto: #000000;
+}

@@ -1,0 +1,44 @@
+/*
+ * ASPECTO GENERAL: colores, letras y esquinas de toda la aplicación.
+ * Cambia un valor aquí y se actualiza en todas las pantallas.
+ */
+:root {
+  /* ---------- Colores principales ---------- */
+  --color-scheme: light;
+  --primary: #e4002b;        /* botones, portada, marcador, enlaces */
+  --primary-dark: #658ba2;   /* cuadros dentro del marcador */
+  --primary-soft: #e3e6fb;   /* botones secundarios */
+  --on-primary: #ffffff;     /* texto encima del color principal */
+  --accent: #dfdfdf;         /* puntos, primer lugar, detalles */
+  --accent-border: #ff0000;  /* borde de la moneda de puntos */
+  --text: #000000;           /* texto normal y avatares */
+  --text-muted: #262e33;     /* texto secundario */
+  --background: #f1f3f4;     /* fondo de la página */
+  --surface: #ffffff;        /* tarjetas, menú y campos */
+  --border: #dde0f2;         /* líneas y bordes */
+  --highlight-row: #e4002b;  /* "tu fila" en el ranking */
+
+  /* ---------- Estados ---------- */
+  --success: #11875a;  --success-soft: #dcf3e8;  --success-text: #0b5e3e;
+  --danger: #e8503f;   --danger-soft: #fde5e2;   --danger-text: #9d2417;
+  --warning-soft: #fff0c2;                       --warning-text: #6d4a00;
+
+  /* ---------- Color de cada tipo de reto ---------- */
+  --type-semanal: var(--primary);
+  --type-mensual: var(--primary);
+  --type-evento: #a35a00;
+  --type-lectura: #7a3fb5;
+  --type-servicio: #c23a2b;
+  --type-asistencia: var(--success);
+  --type-otro: var(--primary);
+
+  /* ---------- Letras (para cambiarlas mira también fonts.js) ---------- */
+  --font-titles: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --font-text: 'Figtree Variable', system-ui, sans-serif;
+
+  /* ---------- Esquinas redondeadas (0 = rectas) ---------- */
+  --radius-pill: 999px;   /* botones y etiquetas */
+  --radius-field: 12px;   /* campos y avisos */
+  --radius-card: 18px;    /* tarjetas */
+  --radius-hero: 24px;    /* marcador y formulario de entrada */
+}

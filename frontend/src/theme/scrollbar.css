@@ -1,0 +1,20 @@
+/* BARRA DE DESPLAZAMIENTO (scroll). Para todas las pantallas.
+   Si quieres otro color solo en una pantalla, copia estas variables dentro de su archivo en theme/pages/. */
+:root {
+  --scroll-ancho: 10px;
+  --scroll-pista: transparent;          /* el carril */
+  --scroll-barra: #c9ccd2;              /* la barra */
+  --scroll-barra-hover: #c72d35;        /* al pasar el mouse o arrastrar */
+  --scroll-borde: 3px;                  /* aire alrededor de la barra: más grande = barra más delgada */
+}
+/* Firefox (no entiende ::-webkit-scrollbar). En Chrome y Edge, estas dos líneas anularían la forma de abajo. */
+@supports not selector(::-webkit-scrollbar) {
+  * { scrollbar-width: thin; scrollbar-color: var(--scroll-barra) var(--scroll-pista); }
+}
+*::-webkit-scrollbar { width: var(--scroll-ancho); height: var(--scroll-ancho); }
+*::-webkit-scrollbar-track { background: var(--scroll-pista); }
+*::-webkit-scrollbar-corner { background: transparent; }
+*::-webkit-scrollbar-thumb { background: var(--scroll-barra); border-radius: 99px; border: var(--scroll-borde) solid transparent; background-clip: padding-box;
+  transition: background-color .2s; }
+*::-webkit-scrollbar-thumb:hover, *::-webkit-scrollbar-thumb:active { background: var(--scroll-barra-hover); background-clip: padding-box; }
+*::-webkit-scrollbar-button { display: none; }

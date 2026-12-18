@@ -1,0 +1,79 @@
+/* COLORES DE: EDITOR DE JUEGOS del comité (vista previa de crucigrama, palabra, parejas, completar y selector de tipo).
+   Lo que cambies aquí solo afecta a esa pantalla. */
+.pg-comite-contenido {
+  
+  --pagina-ancho: 1100px; /* ancho de la pantalla con vista previa */
+
+  /* Crucigrama */
+  --cruci-celda-fondo: #ffffff;
+  --cruci-celda-texto: #000000;
+  --cruci-celda-borde: #9aa7b3;
+  --cruci-numero: #4a4a4a;                  /* numerito de cada palabra */
+  --cruci-palabra-fondo: #f8e3e4;           /* casillas de la palabra que escribes */
+  --cruci-activa-fondo: #c72d35;            /* la casilla donde estás */
+  --cruci-activa-texto: #ffffff;
+  --cruci-pista-fondo: #f1f3f4;
+  --cruci-pista-texto: #000000;
+  --cruci-pista-activa-fondo: #c72d35;
+  --cruci-pista-activa-texto: #ffffff;
+  --cruci-vista-letra: #c72d35;             /* letras en la vista previa del comité */
+
+  /* Adivina la palabra */
+  --palabra-celda-fondo: #ffffff;
+  --palabra-celda-borde: #c9ced4;
+  --palabra-celda-texto: #000000;
+  --palabra-escribiendo-borde: #4a4a4a;
+  --palabra-acierto-fondo: #0b6b47;         /* letra en su lugar */
+  --palabra-acierto-texto: #ffffff;
+  --palabra-lugar-fondo: #c9892b;           /* está, pero en otro lugar */
+  --palabra-lugar-texto: #ffffff;
+  --palabra-falla-fondo: #718aa0;           /* no está */
+  --palabra-falla-texto: #ffffff;
+  --palabra-tecla-fondo: #dfdfdf;
+  --palabra-tecla-texto: #000000;
+  --palabra-pista-fondo: #eaeef2;
+  --palabra-pista-texto: #000000;
+
+  /* Emparejar */
+  --parejas-fondo: #ffffff;
+  --parejas-texto: #000000;
+  --parejas-borde: #dfdfdf;
+  --parejas-hover-borde: #718aa0;
+  --parejas-elegido-fondo: #f8e3e4;         /* el que acabas de tocar */
+  --parejas-elegido-borde: #c72d35;
+  --parejas-elegido-texto: #000000;
+  --parejas-color-1: #c72d35;               /* color de cada pareja unida */
+  --parejas-color-2: #3b6a8f;
+  --parejas-color-3: #0b6b47;
+  --parejas-color-4: #b4791f;
+  --parejas-color-5: #6b46c1;
+  --parejas-color-6: #0f766e;
+
+  /* Completar la frase */
+  --completar-espacio-fondo: #eaeef2;
+  --completar-espacio-borde: #718aa0;
+  --completar-espacio-texto: #000000;
+  --completar-activo-borde: #c72d35;
+  --completar-lleno-fondo: #c72d35;
+  --completar-lleno-texto: #ffffff;
+  --completar-ficha-fondo: #dfdfdf;
+  --completar-ficha-texto: #000000;
+  --completar-ficha-usada-fondo: #f1f3f4;
+  --completar-ficha-usada-texto: #9aa7b3;
+
+  /* Selector de tipo de reto */
+  --tipo-fondo: #ffffff;
+  --tipo-borde: #dfdfdf;
+  --tipo-texto: #000000;
+  --tipo-suave: #4a4a4a;
+  --tipo-hover-borde: #718aa0;
+  --tipo-icono-fondo: #f1f3f4;
+  --tipo-icono-color: #c72d35;
+  --tipo-elegido-fondo: #c72d35;
+  --tipo-elegido-borde: #c72d35;
+  --tipo-elegido-texto: #ffffff;
+  --tipo-elegido-icono-fondo: #ffffff;
+  --tipo-elegido-icono-color: #c72d35;
+  --editor-suave: #4a4a4a;
+  --editor-acento: #c72d35;
+}
